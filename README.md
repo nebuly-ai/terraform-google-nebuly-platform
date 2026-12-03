@@ -180,7 +180,7 @@ You can find examples of code that uses this Terraform module in the [examples](
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_google"></a> [google](#provider\_google) | ~>7.46 |
 | <a name="provider_random"></a> [random](#provider\_random) | ~>3.9 |
 | <a name="provider_tls"></a> [tls](#provider\_tls) | ~>4.3 |
@@ -189,7 +189,7 @@ You can find examples of code that uses this Terraform module in the [examples](
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_gke_cluster_get_credentials"></a> [gke\_cluster\_get\_credentials](#output\_gke\_cluster\_get\_credentials) | The command for connecting with the provisioned GKE cluster. |
 | <a name="output_helm_values"></a> [helm\_values](#output\_helm\_values) | The `values.yaml` file for installing Nebuly with Helm.<br/><br/>  The default standard configuration is used, which uses Traefik as ingress controller and exposes the application to the Internet. This configuration can be customized according to specific needs. |
 | <a name="output_secret_provider_class"></a> [secret\_provider\_class](#output\_secret\_provider\_class) | The `secret-provider-class.yaml` file to make Kubernetes reference the secrets stored in the Key Vault. |
@@ -198,7 +198,7 @@ You can find examples of code that uses this Terraform module in the [examples](
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_allowed_ip_addresses"></a> [allowed\_ip\_addresses](#input\_allowed\_ip\_addresses) | Map of CIDR blocks allowed to connect to the PostgreSQL Cloud SQL instance via public IPv4.<br/>  Each entry key is a human-readable name (e.g. "office", "vpn") and the value is a CIDR block<br/>  (e.g. "1.2.3.4/32").<br/><br/>  If this variable is provided (non-empty), the PostgreSQL instance will be exposed to the internet<br/>  (public IP enabled) and access will be restricted to the specified CIDR ranges. | `map(string)` | `{}` | no |
 | <a name="input_gke_cluster_admin_users"></a> [gke\_cluster\_admin\_users](#input\_gke\_cluster\_admin\_users) | The list of email addresses of the users who will have admin access to the GKE cluster. | `set(string)` | n/a | yes |
 | <a name="input_gke_delete_protection"></a> [gke\_delete\_protection](#input\_gke\_delete\_protection) | Whether the GKE Cluster should have delete protection enabled. | `bool` | `true` | no |
