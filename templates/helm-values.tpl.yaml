@@ -301,8 +301,6 @@ mcpServer:
           - ${platform_domain}
 
 loki:
-  minio:
-    enabled: false
   serviceAccount:
     create: true
     name: loki
